@@ -1,0 +1,11 @@
+Raw records (all 311 request types, 2025): 872,427
+Duplicate service_request_id values: 0
+Street and Sidewalk Cleaning records: 354,020 (40.6% of all 2025 requests)
+Removed source = 'Test': 106 -> 353,914 records
+Open / no close date (excluded from time-to-close only): 1,396
+Negative time to close (data error, excluded from time-to-close only): 150
+Missing neighborhood (labelled 'Unknown', kept in city totals): 4,305
+Final analysis table: 353,914 rows, 14 columns -> SF311_2025_StreetCleaning_clean.csv
+Valid time-to-close records: 352,368
+Median hours to close: 6.8; mean: 39.7; 90th percentile: 78.9
+Share closed within 24 h: 75.0%
